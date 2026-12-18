@@ -272,11 +272,11 @@
 
       if(sig.recipient){
         const scale=Math.min(360/sig.recipient.width,95/sig.recipient.height);
-        ctx.drawImage(sig.recipient,348-sig.recipient.width*scale/2,388-sig.recipient.height*scale,sig.recipient.width*scale,sig.recipient.height*scale);
+        ctx.drawImage(sig.recipient,348-sig.recipient.width*scale/2,408-sig.recipient.height*scale,sig.recipient.width*scale,sig.recipient.height*scale);
       }
       if(sig.officer){
         const scale=Math.min(360/sig.officer.width,95/sig.officer.height);
-        ctx.drawImage(sig.officer,1018-sig.officer.width*scale/2,388-sig.officer.height*scale,sig.officer.width*scale,sig.officer.height*scale);
+        ctx.drawImage(sig.officer,1018-sig.officer.width*scale/2,408-sig.officer.height*scale,sig.officer.width*scale,sig.officer.height*scale);
       }
 
       drawText(($('recipient').value||'').toUpperCase(),348,405,390,15,true,'center');
